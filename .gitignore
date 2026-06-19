@@ -1,0 +1,17 @@
+.env.local
+.env.*.local
+node_modules/
+dist/
+work/
+outputs/
+coverage/
+.DS_Store
+Thumbs.db
+
+# Secrets and local artifacts
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.secret
